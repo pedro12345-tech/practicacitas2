@@ -16,7 +16,6 @@ let citasHistoricas = [
     imagen: "./imagenes/Autores/Juan_pablo_duarte_diez.jpg"
   },
 
-  // Francisco del Rosario Sánchez
   {
     texto: "Entro por Haití porque no puedo entrar por otra parte, pero si alguien intentase mancillar mi nombre, decidle que yo soy la Bandera Nacional.",
     autor: "Francisco del Rosario Sánchez",
